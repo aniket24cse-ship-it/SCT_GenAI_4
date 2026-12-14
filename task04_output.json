@@ -1,0 +1,31 @@
+{
+  "goal": "Build and evaluate a structured GenAI task pipeline with schema validation and clean deliverables.",
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Define Schema and Constraints",
+      "action": "Draft JSON schemas using Pydantic or JSON Schema to define the required structure, types, and constraints for the AI model's output.",
+      "expected_output": "A finalized schema definition file that acts as the source of truth for output validation."
+    },
+    {
+      "step_number": 2,
+      "title": "Implement Pipeline Architecture",
+      "action": "Develop the orchestration layer using a framework like LangChain or Haystack to handle prompt engineering, model invocation, and error handling.",
+      "expected_output": "A functional pipeline script that accepts input, queries the LLM, and passes the raw response to the validator."
+    },
+    {
+      "step_number": 3,
+      "title": "Integrate Validation Logic",
+      "action": "Add a post-processing step that parses the LLM output against the defined schema and triggers retries or error logs if validation fails.",
+      "expected_output": "A robust pipeline that automatically rejects malformed outputs and ensures data integrity."
+    },
+    {
+      "step_number": 4,
+      "title": "Evaluate and Refine",
+      "action": "Run a test dataset through the pipeline, measure success rates, latency, and accuracy, then adjust prompts or model parameters based on results.",
+      "expected_output": "An evaluation report detailing performance metrics and a refined pipeline configuration."
+    }
+  ],
+  "final_summary": "The process establishes a reliable GenAI workflow by enforcing strict schema validation, ensuring that all model outputs are structured, consistent, and ready for downstream consumption.",
+  "model_used": "gemini-3.1-flash-lite"
+}
